@@ -20,6 +20,7 @@ export const navItems: { label: string; short?: string; href: string }[] = [
   { label: "Upcoming Adventures", short: "Adventures", href: "#adventures" },
   { label: "Our Services", short: "Services", href: "#services" },
   { label: "Horse Riding School", short: "Riding School", href: "#horse-school" },
+  { label: "Transportation", short: "Transport", href: "#transport" },
   { label: "Why Choose Us", short: "Why Us", href: "#why" },
   { label: "Our Pricing", short: "Pricing", href: "#pricing" },
   { label: "Testimonials", short: "Reviews", href: "#testimonials" },

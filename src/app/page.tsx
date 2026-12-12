@@ -5,6 +5,7 @@ import { MapSection } from "@/components/MapSection";
 import { Adventures } from "@/components/Adventures";
 import { Services } from "@/components/Services";
 import { HorseSchool } from "@/components/HorseSchool";
+import { Transport } from "@/components/Transport";
 import { WhyUs } from "@/components/WhyUs";
 import { Pricing } from "@/components/Pricing";
 import { Testimonials } from "@/components/Testimonials";
@@ -23,6 +24,7 @@ export default function HomePage() {
       <Adventures />
       <Services />
       <HorseSchool />
+      <Transport />
       <WhyUs />
       <Pricing />
       <Testimonials />

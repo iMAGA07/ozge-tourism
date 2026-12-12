@@ -150,3 +150,7 @@ html.lenis body {
     scroll-behavior: auto !important;
   }
 }
+
+/* Transport showroom: slide progress bar + caption entrance */
+@keyframes fleet-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes fleet-caption { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

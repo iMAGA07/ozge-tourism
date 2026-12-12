@@ -8,6 +8,7 @@ const sections = [
   { id: "map", label: "Discover" },
   { id: "adventures", label: "Adventures" },
   { id: "services", label: "Services" },
+  { id: "transport", label: "Transport" },
   { id: "why", label: "Why us" },
   { id: "pricing", label: "Pricing" },
   { id: "testimonials", label: "Testimonials" },
